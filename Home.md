@@ -4,5 +4,5 @@
 あなたの名前を入力して、診断するボタンを押してください。
 
 ### これはh3タグです。
-[こちらのリンクから遊べます]
+[こちらのリンクから遊べます。]
 (https://github.com/elel6021/assessment/assessment.html)
